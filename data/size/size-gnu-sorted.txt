@@ -1,0 +1,43 @@
+   text	   data	    bss	    dec	    hex	filename
+  23315	   4732	    160	  28207	   6e2f	bin/gcc-nm
+  23315	   4732	    160	  28207	   6e2f	bin/gcc-ranlib
+  23315	   4732	    160	  28207	   6e2f	bin/x86_64-unknown-freebsd15.1-gcc-nm
+  23315	   4732	    160	  28207	   6e2f	bin/x86_64-unknown-freebsd15.1-gcc-ranlib
+  23379	   4732	    160	  28271	   6e6f	bin/gcc-ar
+  23379	   4732	    160	  28271	   6e6f	bin/x86_64-unknown-freebsd15.1-gcc-ar
+  23383	   6800	   4136	  34319	   860f	lib/libatomic.so.3
+  41577	  12578	     48	  54203	   d3bb	lib/gcc/x86_64-unknown-freebsd15.1/16.2.0/plugin/libcc1plugin.so.0
+  71950	  12684	    368	  85002	  14c0a	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/liblto_plugin.so
+  78049	  27016	    848	 105913	  19db9	lib/libitm.so.1
+ 100833	  25601	     56	 126490	  1ee1a	lib/gcc/x86_64-unknown-freebsd15.1/16.2.0/plugin/libcp1plugin.so.0
+ 112909	  24233	    440	 137582	  2196e	lib/libcc1.so.0
+ 119522	  41784	   5336	 166642	  28af2	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/install-tools/fixincl
+ 187130	  24560	   1720	 213410	  341a2	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/plugin/gengtype
+ 214184	  58616	   1224	 274024	  42e68	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/g++-mapper-server
+ 272148	  14808	     16	 286972	  460fc	lib/libquadmath.so.0
+ 286276	  46424	    872	 333572	  51704	lib/libgomp.so.1
+ 408367	  80284	5904152	6392803	 618be3	lib/libubsan.so.1
+1259531	 177880	   4520	1441931	 16008b	bin/gcov-dump
+1279800	 180856	   5032	1465688	 165d58	bin/gcov-tool
+1307151	 178212	5454584	6939947	 69e52b	lib/libasan.so.8
+1307291	 184680	   4936	1496907	 16d74b	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/collect2
+1386234	 397230	   9984	1793448	 1b5da8	lib/libgdruntime.so.7
+1523273	 205728	   5960	1734961	 1a7931	bin/gcov
+2242206	 218080	  19208	2479494	 25d586	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/lto-wrapper
+2321836	 224024	  20776	2566636	 2729ec	bin/gcc
+2321836	 224024	  20776	2566636	 2729ec	bin/x86_64-unknown-freebsd15.1-gcc
+2321836	 224024	  20776	2566636	 2729ec	bin/x86_64-unknown-freebsd15.1-gcc-16.2.0
+2322828	 224016	  20776	2567620	 272dc4	bin/cpp
+2325812	 224008	  20776	2570596	 273964	bin/c++
+2325812	 224008	  20776	2570596	 273964	bin/g++
+2325812	 224008	  20776	2570596	 273964	bin/x86_64-unknown-freebsd15.1-c++
+2325812	 224008	  20776	2570596	 273964	bin/x86_64-unknown-freebsd15.1-g++
+2325964	 224056	  20776	2570796	 273a2c	bin/gdc
+2325964	 224056	  20776	2570796	 273a2c	bin/x86_64-unknown-freebsd15.1-gdc
+2529949	 421578	  17760	2969287	 2d4ec7	lib/libstdc++.so.6
+41717746	4746704	1995664	48460114	2e37152	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/lto1
+41719656	4747464	1995632	48462752	2e37ba0	bin/lto-dump
+43171065	4878832	1999088	50048985	2fbafd9	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/cc1
+45750647	5211112	2004176	52965935	328322f	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/cc1plus
+47486726	5920432	2007880	55415038	34d90fe	libexec/gcc/x86_64-unknown-freebsd15.1/16.2.0/d21
+8431276	1591850	  13928	10037054	 99273e	lib/libgphobos.so.7
