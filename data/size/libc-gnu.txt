@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+1944789	 355660	1160409	3460858	 34cefa	/usr/obj/usr/src/amd64.amd64/lib/libc/libc.so.7

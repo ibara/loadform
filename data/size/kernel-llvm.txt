@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+20684134	1673041	8814208	31171383	1dba337	/usr/obj/usr/src/amd64.amd64/sys/GENERIC/kernel

@@ -1,0 +1,3 @@
+Gadget listing removed becaus it was larger than GitHub's per-file size limits.
+
+Unique gadgets found: 886936
