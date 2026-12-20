@@ -8,3 +8,4 @@ timing
 a.out
 stats
 *.o
+.DS_Store
