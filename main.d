@@ -2,6 +2,7 @@
  + Copyright (c) 2025-2026 Brian Callahan <bcallaha@monmouth.edu>
  +                         Jenna Esposito <jennaesp.ml@gmail.com>
  +                         Aaila Arif <aailaarif03@gmail.com>
+ +                         Miriam Abecasis <s1354404@monmouth.edu>
  +
  + Permission to use, copy, modify, and distribute this software for any
  + purpose with or without fee is hereby granted, provided that the above
@@ -34,7 +35,8 @@ int main(string[] args) {
         stderr.writeln(v());
         stderr.writeln("\nCopyright (c) 2025-2026 Brian Callahan <bcallaha@monmouth.edu>");
         stderr.writeln("                        Jenna Esposito <jennaesp.ml@gmail.com>");
-        stderr.writeln("                        Aaila Arif <aailaarif03@gmail.com>\n");
+        stderr.writeln("                        Aaila Arif <aailaarif03@gmail.com>");
+        stderr.writeln("                        Miriam Abecasis <s1354404@monmouth.edu>\n");
         stderr.writeln("Permission to use, copy, modify, and distribute this software for any");
         stderr.writeln("purpose with or without fee is hereby granted, provided that the above");
         stderr.writeln("copyright notice and this permission notice appear in all copies.\n");
