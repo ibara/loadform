@@ -3,7 +3,6 @@ config.d
 process.d
 loadform
 sqlite3.s
-out.txt
 timing
 a.out
 stats
