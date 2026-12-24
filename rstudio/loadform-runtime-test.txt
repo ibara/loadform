@@ -27,17 +27,17 @@ Attaching package: ‘rstatix’
 The following object is masked from ‘package:stats’:
 
     filter
+> wilcox_test(run ~ group, data = my_data, paired = FALSE)
+# A tibble: 1 × 7
+  .y.   group1  group2          n1    n2 statistic     p
+* <chr> <chr>   <chr>        <int> <int>     <dbl> <dbl>
+1 run   Control Experimental  1000  1000    511745 0.249
+> wilcox_effsize(run ~ group, data = my_data, paired = FALSE)
+# A tibble: 1 × 7
+  .y.   group1  group2       effsize    n1    n2 magnitude
+* <chr> <chr>   <chr>          <dbl> <int> <int> <ord>    
+1 run   Control Experimental  0.0258  1000  1000 small    
 > library(TOSTER)
-> library(vioplot)
-Loading required package: sm
-Package 'sm', version 2.2-6.0: type help(sm) for summary information
-Loading required package: zoo
-
-Attaching package: ‘zoo’
-
-The following objects are masked from ‘package:base’:
-
-    as.Date, as.Date.numeric
 > wilcox_TOST(formula = run ~ group, data = my_data, eqb = 0.01)
 
 Wilcoxon rank sum test with continuity correction
@@ -57,4 +57,3 @@ Effect Sizes
                            Estimate             C.I. Conf. Level
 Median of Differences     5.091e-05           [0, 0]         0.9
 Rank-Biserial Correlation 2.349e-02 [-0.019, 0.0659]         0.9
-
