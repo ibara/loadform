@@ -1,0 +1,183 @@
+--- ropfinder-libatomic-gnu.txt	2026-12-20 17:58:24.851164000 -0500
++++ ropfinder-libatomic-rop.txt	2026-12-20 17:58:33.234946000 -0500
+@@ -26,9 +26,7 @@
+ 0x000000000000205f : mov edi, 0xf6000003 ; ret
+ 0x00000000000020e1 : leave ; jmp 0x1b10
+ 0x0000000000002182 : and al, 0xf6 ; ret
+-0x00000000000021e6 : ret 0xc083
+ 0x00000000000022e3 : ret 0xf340
+-0x0000000000002319 : retf 0xc472
+ 0x0000000000002328 : lock or qword ptr [rsp], 0 ; jmp 0x2017
+ 0x0000000000002329 : or qword ptr [rsp], 0 ; jmp 0x2017
+ 0x000000000000232a : or dword ptr [rsp], 0 ; jmp 0x2017
+@@ -50,7 +48,6 @@
+ 0x0000000000002465 : add bh, ah ; jmp 0x2089
+ 0x0000000000002476 : add r15b, sil ; jmp 0x2089
+ 0x0000000000002477 : add bh, dh ; jmp 0x2089
+-0x0000000000002700 : ret 0x5d41
+ 0x0000000000002705 : pop rbp ; jmp 0x1ad0
+ 0x00000000000027a9 : leave ; jmp 0x25ec
+ 0x0000000000002836 : xor ecx, ecx ; jmp 0x2524
+@@ -98,38 +95,16 @@
+ 0x0000000000003594 : and al, 0 ; ret
+ 0x00000000000035f1 : mov dh, 7 ; ret
+ 0x0000000000003646 : add eax, esi ; ret
+-0x0000000000003676 : ret 0xf121
+ 0x000000000000367f : mov eax, edx ; ret
+-0x0000000000003694 : ret 0xf221
+-0x00000000000036a6 : ret 0xf109
+-0x00000000000036c4 : ret 0xf209
+-0x00000000000036d6 : ret 0xf131
+-0x00000000000036f4 : ret 0xf231
+-0x0000000000003704 : ret 0xc189
+ 0x0000000000003711 : mov eax, ecx ; ret
+ 0x0000000000003751 : mov bh, 7 ; ret
+ 0x0000000000003ab8 : add rax, rsi ; ret
+-0x0000000000003ae8 : ret 0x2148
+ 0x0000000000003af3 : mov rax, rdx ; ret
+-0x0000000000003b28 : ret 0x948
+-0x0000000000003b68 : ret 0x3148
+-0x0000000000003ba5 : ret 0x8948
+ 0x0000000000003bb6 : mov rax, rcx ; ret
+-0x0000000000003c3f : ret 0xd2f7
+ 0x0000000000003cc7 : pop rbp ; jmp 0x32b0
+-0x0000000000003d68 : retf 0x948
+ 0x00000000000047c6 : add al, bpl ; ret
+ 0x00000000000047c7 : add al, ch ; ret
+ 0x0000000000004815 : retf 0x8948
+-0x0000000000004873 : ret 0x314c
+-0x0000000000004879 : ret 0x974
+-0x00000000000049c2 : ret 0x894d
+-0x00000000000049ce : ret 0x1149
+-0x0000000000004ac2 : ret 0x8949
+-0x0000000000004ace : ret 0x194d
+-0x0000000000004bce : ret 0x2149
+-0x0000000000004cce : ret 0x949
+-0x0000000000004dce : ret 0x3149
+ 0x0000000000005718 : ret 0xffc8
+ 0x0000000000005811 : ret 0xffff
+ 0x0000000000005924 : ror byte ptr [rip - 0x21040000], 0xff ; call rsp
+@@ -202,6 +177,7 @@
+ 0x00000000000021b1 : mov esi, dword ptr [rbp - 0x10] ; jmp 0x2017
+ 0x000000000000220a : mov dword ptr [rbp - 0x50], eax ; jmp 0x21d6
+ 0x0000000000002215 : xchg word ptr [rsi], ax ; jmp 0x2017
++0x0000000000002319 : sal dword ptr [rdx - 0x3c], 1 ; jmp 0x218c
+ 0x0000000000002369 : movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x218c
+ 0x000000000000236a : adc dword ptr [rax - 0x30], eax ; jmp 0x218c
+ 0x000000000000238c : movups xmmword ptr [r12 + rax - 0x10], xmm0 ; jmp 0x218c
+@@ -264,6 +240,7 @@
+ 0x0000000000002ebd : mov dword ptr [rsi], eax ; jmp 0x2e8a
+ 0x0000000000002ed0 : mov word ptr [rcx], ax ; jmp 0x2c31
+ 0x0000000000002f53 : xor byte ptr [rcx], bh ; iretd
++0x0000000000002fd9 : sal dword ptr [rdx - 0x3c], 1 ; jmp 0x2ddc
+ 0x000000000000305a : fidiv dword ptr [rdx - 0x37] ; jmp 0x2c31
+ 0x0000000000003099 : movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x2ddc
+ 0x000000000000309a : adc dword ptr [rax - 0x30], eax ; jmp 0x2ddc
+@@ -323,7 +300,6 @@
+ 0x0000000000003aa4 : xadd qword ptr [rdi], rax ; ret
+ 0x0000000000003d9d : movaps xmmword ptr [rdi], xmm0 ; jmp 0x3d79
+ 0x0000000000003d9e : sub dword ptr [rdi], eax ; jmp 0x3d79
+-0x0000000000004954 : fmul qword ptr [rax - 0x77] ; retf
+ 0x00000000000059b9 : loopne 0x59ba ; call qword ptr [rax + 0xf]
+ 0x0000000000005a31 : loope 0x5a32 ; call qword ptr [rax - 0x3fffff0]
+ 0x0000000000005a4f : add byte ptr [rdx + riz*8 - 1], cl ; jmp rsp
+@@ -441,7 +417,6 @@
+ 0x0000000000002466 : cld ; jmp 0x2089
+ 0x0000000000002501 : jmp 0x254f
+ 0x0000000000002603 : jmp 0x2571
+-0x000000000000267a : or eax, 0x891374d0 ; ret 0xc083
+ 0x00000000000026a5 : jmp 0x2645
+ 0x00000000000026d3 : jmp 0x2524
+ 0x0000000000002706 : jmp 0x1ad0
+@@ -599,20 +574,14 @@
+ 0x0000000000001e75 : jb 0x1e3f ; jmp 0x1ca9
+ 0x00000000000021b2 : jne 0x21a4 ; jmp 0x2017
+ 0x0000000000002296 : jb 0x2260 ; jmp 0x2089
+-0x0000000000002317 : xor byte ptr [rcx], bh ; retf 0xc472
+ 0x000000000000231a : jb 0x22e0 ; jmp 0x218c
+-0x000000000000267b : sal byte ptr [rbx + rdx - 0x77], 1 ; ret 0xc083
+ 0x00000000000027a8 : jb 0x2773 ; jmp 0x25ec
+ 0x0000000000002f56 : jb 0x2f20 ; jmp 0x2cc5
+ 0x0000000000002fda : jb 0x2fa0 ; jmp 0x2ddc
+ 0x000000000000305b : jb 0x3026 ; jmp 0x2c31
+ 0x00000000000033a4 : jne 0x3396 ; jmp 0x331d
+ 0x0000000000003484 : jne 0x3476 ; jmp 0x33fd
+-0x000000000000371e : add byte ptr [rax - 0x76f849f1], dl ; ret 0xf221
+-0x000000000000396f : add byte ptr [rbx - 0x763e76f9], cl ; ret 0xf121
+ 0x0000000000004814 : outsb dx, byte ptr [rsi] ; retf 0x8948
+-0x00000000000049bf : add byte ptr [rbp - 0x77], cl ; ret 0x894d
+-0x0000000000004abf : add byte ptr [rcx - 0x77], cl ; ret 0x8949
+ 0x000000000000580b : add byte ptr [rbp - 0x64000000], bl ; ret 0xffff
+ 0x0000000000005aa9 : jrcxz 0x5aaa ; call rax
+ 0x0000000000005ab1 : jrcxz 0x5ab2 ; jmp rsp
+@@ -856,6 +825,7 @@
+ 0x00000000000020fa : mov rax, qword ptr [r13] ; xchg qword ptr [rsi], rax ; jmp 0x2017
+ 0x00000000000020fb : mov eax, dword ptr [rbp] ; xchg qword ptr [rsi], rax ; jmp 0x2017
+ 0x0000000000002208 : add byte ptr [rax], al ; mov dword ptr [rbp - 0x50], eax ; jmp 0x21d6
++0x0000000000002317 : xor byte ptr [rbx], bh ; sal dword ptr [rdx - 0x3c], 1 ; jmp 0x218c
+ 0x0000000000002364 : movdqu xmm0, xmmword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x218c
+ 0x0000000000002365 : movq mm0, qword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x218c
+ 0x0000000000002368 : ror byte ptr [rdi], 1 ; adc dword ptr [rax - 0x30], eax ; jmp 0x218c
+@@ -868,7 +838,6 @@
+ 0x0000000000002448 : mov ecx, dword ptr [rbp + rax - 8] ; mov qword ptr [rdx + rax - 8], rcx ; jmp 0x2089
+ 0x000000000000245e : mov ecx, dword ptr [r13 + rax - 4] ; mov dword ptr [rdx + rax - 4], ecx ; jmp 0x2089
+ 0x000000000000245f : mov ecx, dword ptr [rbp + rax - 4] ; mov dword ptr [rdx + rax - 4], ecx ; jmp 0x2089
+-0x0000000000002679 : je 0x2688 ; sal byte ptr [rbx + rdx - 0x77], 1 ; ret 0xc083
+ 0x0000000000002880 : movdqu xmm0, xmmword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x25ec
+ 0x0000000000002881 : movq mm0, qword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x25ec
+ 0x0000000000002884 : ror byte ptr [rdi], 1 ; adc dword ptr [rax - 0x30], eax ; jmp 0x25ec
+@@ -887,6 +856,7 @@
+ 0x0000000000002da4 : and byte ptr [rdi], cl ; test dword ptr [rbp - 0x9fffffe], edi ; ret
+ 0x0000000000002ecd : xchg word ptr [rsi], ax ; mov word ptr [rcx], ax ; jmp 0x2c31
+ 0x0000000000002ece : xchg dword ptr [rsi], eax ; mov word ptr [rcx], ax ; jmp 0x2c31
++0x0000000000002fd7 : xor byte ptr [rbx], bh ; sal dword ptr [rdx - 0x3c], 1 ; jmp 0x2ddc
+ 0x0000000000003058 : xor byte ptr [rcx], bh ; fidiv dword ptr [rdx - 0x37] ; jmp 0x2c31
+ 0x0000000000003094 : movdqu xmm0, xmmword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x2ddc
+ 0x0000000000003095 : movq mm0, qword ptr [rdx - 0x30] ; movups xmmword ptr [rax - 0x30], xmm0 ; jmp 0x2ddc
+@@ -923,8 +893,6 @@
+ 0x0000000000003d99 : movq mm0, qword ptr [rbp - 0x30] ; movaps xmmword ptr [rdi], xmm0 ; jmp 0x3d79
+ 0x0000000000003d9b : ror byte ptr [r15], 1 ; sub dword ptr [rdi], eax ; jmp 0x3d79
+ 0x0000000000003d9c : ror byte ptr [rdi], 1 ; sub dword ptr [rdi], eax ; jmp 0x3d79
+-0x0000000000004951 : ror dword ptr [rcx - 0x77], cl ; fmul qword ptr [rax - 0x77] ; retf
+-0x0000000000004e57 : ror dword ptr [rcx - 0x77], 1 ; fmul qword ptr [rax - 0x77] ; retf
+ 0x0000000000005a4d : adc byte ptr [rax], al ; add byte ptr [rdx + riz*8 - 1], cl ; jmp rsp
+ 0x0000000000005a4e : add byte ptr [rax], al ; loop 0x5a52 ; jmp rsp
+ 0x0000000000005aad : adc dword ptr [rax], eax ; add byte ptr [rbx + riz*8 - 1], bl ; jmp rsp
+@@ -1096,6 +1064,7 @@
+ 0x0000000000001c93 : mov esi, ecx ; movsxd rax, dword ptr [rdx + rdi*4] ; add rax, rdx ; jmp rax
+ 0x0000000000001ec2 : mov bh, 4 ; and al, 0x66 ; mov dword ptr [r13], eax ; jmp 0x1ca9
+ 0x0000000000001f79 : add byte ptr [rax + 0x63], cl ; add al, 0xba ; add rax, rdx ; jmp rax
++0x0000000000002700 : rol byte ptr [rcx + 0x5d], 1 ; pop r14 ; pop rbp ; jmp 0x1ad0
+ 0x0000000000002c89 : push rbx ; add al, byte ptr [rax] ; add dh, dh ; ret
+ 0x000000000000339d : cmp esi, dword ptr [rbp - 0x38] ; jne 0x3390 ; mov r14, qword ptr [rbp - 0x10] ; jmp 0x331d
+ 0x000000000000347d : cmp esi, dword ptr [rbp - 0x38] ; jne 0x3470 ; mov r14, qword ptr [rbp - 0x10] ; jmp 0x33fd
+@@ -1111,7 +1080,6 @@
+ 0x00000000000006c4 : add byte ptr [rax], al ; add byte ptr [rax], al ; ret 5
+ 0x0000000000000a24 : add byte ptr [rax], al ; add byte ptr [rax], al ; ret 4
+ 0x00000000000034f8 : imul esp, dword ptr [rax], 0xff08920 ; xchg ebp, eax ; ret 0xff25
+-0x000000000000371c : add byte ptr [rax], al ; add byte ptr [rax - 0x76f849f1], dl ; ret 0xf221
+ 0x000000000000391c : rol bl, 0x66 ; nop ; mov eax, esi ; xchg dword ptr [rdi], eax ; ret
+ 0x0000000000000024 : add byte ptr [rax], al ; add byte ptr [rax], al ; pop rax ; retf
+ 0x0000000000001b3c : add byte ptr [rax], al ; add byte ptr [rax], al ; xor eax, eax ; ret
+@@ -1199,7 +1167,6 @@
+ 0x00000000000020da : mov esp, dword ptr [rbp - 0x20] ; mov r13, qword ptr [rbp - 0x18] ; leave ; jmp 0x1b10
+ 0x0000000000002366 : outsd dx, dword ptr [rsi] ; ror byte ptr [rdi], 1 ; adc dword ptr [rax - 0x30], eax ; jmp 0x218c
+ 0x0000000000002416 : outsd dx, dword ptr [rsi] ; ror byte ptr [r15], 1 ; adc dword ptr [rax - 0x30], eax ; jmp 0x2089
+-0x0000000000002676 : ror byte ptr [rax - 0x73], 1 ; je 0x2688 ; sal byte ptr [rbx + rdx - 0x77], 1 ; ret 0xc083
+ 0x0000000000002882 : outsd dx, dword ptr [rsi] ; ror byte ptr [rdi], 1 ; adc dword ptr [rax - 0x30], eax ; jmp 0x25ec
+ 0x0000000000002ad7 : mov r14, qword ptr [rbp - 0x10] ; mov r15, qword ptr [rbp - 8] ; leave ; ret
+ 0x0000000000002ad8 : mov esi, dword ptr [rbp - 0x10] ; mov r15, qword ptr [rbp - 8] ; leave ; ret
+@@ -1227,7 +1194,6 @@
+ 0x0000000000003d9a : outsd dx, dword ptr [rsi] ; ror byte ptr [r15], 1 ; sub dword ptr [rdi], eax ; jmp 0x3d79
+ 0x00000000000047fc : mov rax, qword ptr [rbp - 0x10] ; mov rdx, qword ptr [rbp - 8] ; pop rbp ; ret
+ 0x00000000000047fd : mov eax, dword ptr [rbp - 0x10] ; mov rdx, qword ptr [rbp - 8] ; pop rbp ; ret
+-0x0000000000004e54 : ror dword ptr [rax - 9], cl ; ror dword ptr [rcx - 0x77], 1 ; fmul qword ptr [rax - 0x77] ; retf
+ 0x0000000000001b22 : pop rdx ; pop rdi ; add byte ptr [rax], al ; push 7 ; jmp 0x1aa0
+ 0x0000000000001cac : sub byte ptr [rbx + 0x41], bl ; pop rsp ; pop r13 ; pop rbp ; ret
+ 0x0000000000001cad : pop rbx ; pop r12 ; pop r13 ; pop rbp ; ret
+@@ -1310,4 +1276,4 @@
+ 0x0000000000004538 : loopne 0x4586 ; mov edx, ebp ; pop r12 ; pop r13 ; pop rbp ; ret
+ 0x00000000000046ae : loopne 0x46fc ; mov edx, ebp ; pop r12 ; pop r13 ; pop rbp ; ret
+ 
+-Unique gadgets found: 1309
++Unique gadgets found: 1275
