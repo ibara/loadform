@@ -4,3 +4,4 @@ loadform raw data
 * gadgets/ = gadget raw data
 * runtime/ = runtime test raw data
 * rstudio/ = RStudio console logs
+* GadgetSetAnalyzer/ = raw results from GSA

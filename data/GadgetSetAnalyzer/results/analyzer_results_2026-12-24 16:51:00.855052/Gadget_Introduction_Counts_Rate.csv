@@ -1,0 +1,3 @@
+Package Variant,Total Gadgets,Total Introduction Rate,ROP Gadgets,ROP Introduction Rate,JOP Gadgets,JOP Introduction Rate,COP Gadgets,COP Introduction Rate
+libc.so.7.gnu,15818, ,7812, ,2930, ,4178
+rop,15255,0.4%,7243,0.6%,2932,0.3%,4180,0.2%

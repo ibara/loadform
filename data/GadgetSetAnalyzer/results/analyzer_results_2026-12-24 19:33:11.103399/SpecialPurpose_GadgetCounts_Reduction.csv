@@ -1,0 +1,4 @@
+Special Purpose Gadget Counts + Introduction
+Package Variant,Syscall Gadgets,JOP Dispatcher Gadgets,JOP Dataloader Gadgets,JOP Initializers,JOP Trampolines,COP Dispatcher Gadgets,COP Dataloader Gadgets,COP Initializers,COP Strong Trampoline Gadgets,COP Intra-stack Pivot Gadgets
+cc1plus.gnu,13214,160,614,0,75,126,305,0,0,128
+rop,13335 (-121; -0.9%),160 (0; 0.0%),614 (0; 0.0%),0 (0; 0.0%),75 (0; 0.0%),126 (0; 0.0%),305 (0; 0.0%),0 (0; 0.0%),0 (0; 0.0%),128 (0; 0.0%)

@@ -1,0 +1,3 @@
+Package Variant,Practical ROP Exploit,ASLR-Proof Practical ROP Exploit,Simple Turing Completeness
+gcc-nm.gnu,6 of 11,20 of 35,4 of 17
+rop,6 (0),20 (0),4 (0)

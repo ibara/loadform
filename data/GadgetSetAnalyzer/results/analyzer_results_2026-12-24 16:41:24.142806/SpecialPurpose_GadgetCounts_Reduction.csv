@@ -1,0 +1,4 @@
+Special Purpose Gadget Counts + Introduction
+Package Variant,Syscall Gadgets,JOP Dispatcher Gadgets,JOP Dataloader Gadgets,JOP Initializers,JOP Trampolines,COP Dispatcher Gadgets,COP Dataloader Gadgets,COP Initializers,COP Strong Trampoline Gadgets,COP Intra-stack Pivot Gadgets
+gcc.gnu,1572,28,90,0,9,37,30,0,0,33
+rop,1591 (-19; -1.2%),27 (1; 3.6%),102 (-12; -13.3%),0 (0; 0.0%),11 (-2; -22.2%),46 (-9; -24.3%),29 (1; 3.3%),0 (0; 0.0%),0 (0; 0.0%),31 (2; 6.1%)

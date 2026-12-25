@@ -1,0 +1,3 @@
+Package Variant,Total Gadgets,ROP Gadgets,JOP Gadgets,COP Gadgets,Special Purpose Gadgets
+cc1plus.gnu,168505,111007,17628,25248,14622
+rop,161855 (6650; 3.9%),104138 (6869; 6.2%),17684 (-56; -0.3%),25290 (-42; -0.2%),14743 (-121; -0.8%)
